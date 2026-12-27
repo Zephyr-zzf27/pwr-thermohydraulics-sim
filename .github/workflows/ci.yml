@@ -1,0 +1,45 @@
+name: CI · Thermal-Hydraulics Verification & Docs Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-physics-and-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install numerical dependencies
+        run: python -m pip install --upgrade pip numpy scipy
+
+      - name: Run unit test suite (21 physics & numerical benchmarks)
+        run: python -m unittest discover -s tests -v
+
+      - name: Regenerate & XML-validate publication SVG figures
+        run: |
+          python scripts/generate_figures.py
+          python -c "import xml.etree.ElementTree as ET, glob; [ET.parse(f) for f in sorted(glob.glob('assets/figures/*.svg'))]; print('All SVG figures valid XML')"
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate docs JS syntax and offline vendor bundle
+        run: |
+          node --check docs/app.js
+          node --check docs/data.js
+          test -f docs/index.html
+          test -f docs/.nojekyll
+          test -f docs/vendor/katex/katex.min.js
+          test -f docs/vendor/marked/marked.umd.js
+          ls -la docs/figures/*.svg

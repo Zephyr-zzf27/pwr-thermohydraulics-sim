@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "pwr-thermohydraulics-sim: PWR Thermal-Hydraulics, Fuel Pin Heat Transfer, W-3 DNBR Safety Margin & LOFA Transient Simulator"
+message: "If you use this software or educational thermal-hydraulics notes in academic work, please cite it as below."
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Zefeng"
+    alias: "Zephyr-zzf27"
+    email: "3526575431@qq.com"
+    affiliation: "Harbin Engineering University (College of Nuclear Science and Technology)"
+repository-code: "https://github.com/Zephyr-zzf27/pwr-thermohydraulics-sim"
+url: "https://zephyr-zzf27.github.io/pwr-thermohydraulics-sim/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-04-01"
+keywords:
+  - nuclear-engineering
+  - pressurized-water-reactor
+  - HPR1000
+  - thermal-hydraulics
+  - DNBR
+  - W-3-CHF
+  - LOFA
+  - fuel-pin-conduction
+  - IAPWS-IF97

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 565" width="1040" height="565" role="img" aria-label="Figure 3. W-3 Critical Heat Flux (CHF) &amp; DNBR Core Safety Margin">
+<rect width="1040" height="565" rx="6" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1.2"/>
+<line x1="28" y1="64" x2="1012" y2="64" stroke="#E2DFD7" stroke-width="1"/>
+<text x="30" y="33" fill="#16181D" font-family="'Newsreader', Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="600" letter-spacing="0.1">Figure 3. W-3 Critical Heat Flux (CHF) &amp; DNBR Core Safety Margin</text>
+<text x="30" y="53" fill="#4B5563" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">Tong (1967) non-uniform F-factor shifts MDNBR = 2.607 above midplane to z = 2.59 m (z/H = 0.71) vs 1.30 design limit</text>
+<text x="1012" y="552" text-anchor="end" fill="#6B7280" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="9.5">pwr-thermohydraulics-sim · HPR1000 Reference (15.5 MPa, 3050 MWth) · Zefeng Zhang / HEU</text>
+<rect x="78" y="96" width="432" height="390" fill="#FFFFFF" stroke="#16181D" stroke-width="1.1"/>
+<line x1="78.00" y1="486" x2="78.00" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="78.00" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">0.0</text>
+<line x1="184.23" y1="96" x2="184.23" y2="486" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="184.23" y1="486" x2="184.23" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="184.23" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">0.9</text>
+<line x1="294.00" y1="96" x2="294.00" y2="486" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="294.00" y1="486" x2="294.00" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="294.00" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">1.8</text>
+<line x1="396.69" y1="96" x2="396.69" y2="486" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="396.69" y1="486" x2="396.69" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="396.69" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">2.7</text>
+<line x1="510.00" y1="486" x2="510.00" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="510.00" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">3.7</text>
+<line x1="73.5" y1="486.00" x2="78" y2="486.00" stroke="#16181D" stroke-width="1"/>
+<text x="70" y="489.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">0</text>
+<line x1="78" y1="421.00" x2="510" y2="421.00" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="73.5" y1="421.00" x2="78" y2="421.00" stroke="#16181D" stroke-width="1"/>
+<text x="70" y="424.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">1</text>
+<line x1="78" y1="356.00" x2="510" y2="356.00" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="73.5" y1="356.00" x2="78" y2="356.00" stroke="#16181D" stroke-width="1"/>
+<text x="70" y="359.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">2</text>
+<line x1="78" y1="291.00" x2="510" y2="291.00" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="73.5" y1="291.00" x2="78" y2="291.00" stroke="#16181D" stroke-width="1"/>
+<text x="70" y="294.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">3</text>
+<line x1="78" y1="226.00" x2="510" y2="226.00" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="73.5" y1="226.00" x2="78" y2="226.00" stroke="#16181D" stroke-width="1"/>
+<text x="70" y="229.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">4</text>
+<line x1="78" y1="161.00" x2="510" y2="161.00" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="73.5" y1="161.00" x2="78" y2="161.00" stroke="#16181D" stroke-width="1"/>
+<text x="70" y="164.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">5</text>
+<line x1="73.5" y1="96.00" x2="78" y2="96.00" stroke="#16181D" stroke-width="1"/>
+<text x="70" y="99.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">6</text>
+<text x="294.00" y="523" text-anchor="middle" fill="#16181D" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Axial Core Elevation z [m]</text>
+<text x="30.00" y="291.00" text-anchor="middle" fill="#16181D" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" transform="rotate(-90 30.00 291.00)">Heat Flux q&#x27;&#x27; [MW/m²]</text>
+<text x="294" y="86" text-anchor="middle" fill="#16181D" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">(a) Local Heat Flux vs W-3 Critical Heat Flux</text>
+<line x1="294.00" y1="96" x2="294.00" y2="486" stroke="#6B7280" stroke-width="1" stroke-dasharray="3,4" opacity="0.75"/>
+<text x="294.00" y="478" text-anchor="middle" fill="#6B7280" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="9.2">Midplane z/H = 0.50</text>
+<line x1="383.49" y1="96" x2="383.49" y2="486" stroke="#1F6E5C" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polyline fill="none" stroke="#5B4B8A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,4" points="78.00,99.25 81.09,99.25 84.17,99.25 87.26,99.25 90.34,99.39 93.43,99.98 96.51,100.63 99.60,101.33 102.69,102.08 105.77,102.88 108.86,103.73 111.94,104.64 115.03,105.59 118.11,106.59 121.20,107.65 124.29,108.75 127.37,109.90 130.46,111.09 133.54,112.34 136.63,113.62 139.71,114.96 142.80,116.34 145.89,117.76 148.97,119.22 152.06,120.73 155.14,122.28 158.23,123.87 161.31,125.50 164.40,127.17 167.49,128.87 170.57,130.61 173.66,132.39 176.74,134.21 179.83,136.06 182.91,137.94 186.00,139.85 189.09,141.80 192.17,143.78 195.26,145.78 198.34,147.82 201.43,149.88 204.51,151.97 207.60,154.08 210.69,156.22 213.77,158.39 216.86,160.57 219.94,162.77 223.03,165.00 226.11,167.24 229.20,169.51 232.29,171.79 235.37,174.08 238.46,176.39 241.54,178.71 244.63,181.05 247.71,183.40 250.80,185.76 253.89,188.12 256.97,190.50 260.06,192.88 263.14,195.27 266.23,197.66 269.31,200.06 272.40,202.46 275.49,204.86 278.57,207.26 281.66,209.67 284.74,212.07 287.83,214.46 290.91,216.86 294.00,219.25 297.09,221.64 300.17,224.01 303.26,226.39 306.34,228.75 309.43,231.10 312.51,233.45 315.60,235.78 318.69,238.10 321.77,240.40 324.86,242.70 327.94,244.98 331.03,247.24 334.11,249.48 337.20,251.71 340.29,253.92 343.37,256.11 346.46,258.28 349.54,260.43 352.63,262.56 355.71,264.66 358.80,266.75 361.89,268.81 364.97,270.84 368.06,272.85 371.14,274.83 374.23,276.79 377.31,278.71 380.40,280.61 383.49,282.49 386.57,284.33 389.66,286.14 392.74,287.92 395.83,289.67 398.91,291.39 402.00,293.07 405.09,294.73 408.17,296.35 411.26,297.93 414.34,299.48 417.43,301.00 420.51,302.48 423.60,303.92 426.69,305.33 429.77,306.70 432.86,308.03 435.94,309.33 439.03,310.59 442.11,311.81 445.20,312.99 448.29,314.13 451.37,315.23 454.46,316.29 457.54,317.32 460.63,318.30 463.71,319.24 466.80,320.14 469.89,321.00 472.97,321.82 476.06,322.59 479.14,323.33 482.23,324.02 485.31,324.67 488.40,325.28 491.49,325.84 494.57,326.36 497.66,326.84 500.74,327.28 503.83,327.67 506.91,328.02 510.00,328.33"/>
+<polyline fill="none" stroke="#123B5D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="78.00,99.25 81.09,99.25 84.17,99.25 87.26,99.25 90.34,99.25 93.43,99.25 96.51,99.25 99.60,99.25 102.69,99.25 105.77,99.25 108.86,99.25 111.94,99.25 115.03,99.25 118.11,99.25 121.20,99.25 124.29,99.25 127.37,99.25 130.46,99.25 133.54,99.25 136.63,99.25 139.71,99.25 142.80,99.25 145.89,99.25 148.97,99.25 152.06,99.25 155.14,99.25 158.23,99.25 161.31,99.25 164.40,99.25 167.49,99.25 170.57,101.09 173.66,103.96 176.74,106.82 179.83,109.66 182.91,112.50 186.00,115.33 189.09,118.16 192.17,120.99 195.26,123.82 198.34,126.65 201.43,129.48 204.51,132.31 207.60,135.15 210.69,137.99 213.77,140.84 216.86,143.70 219.94,146.55 223.03,149.42 226.11,152.29 229.20,155.17 232.29,158.05 235.37,160.94 238.46,163.83 241.54,166.73 244.63,169.64 247.71,172.55 250.80,175.46 253.89,178.38 256.97,181.30 260.06,184.22 263.14,187.14 266.23,190.07 269.31,193.00 272.40,195.93 275.49,198.86 278.57,201.78 281.66,204.71 284.74,207.64 287.83,210.56 290.91,213.48 294.00,216.39 297.09,219.31 300.17,222.21 303.26,225.11 306.34,228.01 309.43,230.90 312.51,233.78 315.60,236.65 318.69,239.52 321.77,242.38 324.86,245.22 327.94,248.06 331.03,250.89 334.11,253.70 337.20,256.50 340.29,259.30 343.37,262.08 346.46,264.84 349.54,267.60 352.63,270.34 355.71,273.06 358.80,275.77 361.89,278.47 364.97,281.15 368.06,283.82 371.14,286.48 374.23,289.11 377.31,291.74 380.40,294.35 383.49,296.94 386.57,299.52 389.66,302.09 392.74,304.64 395.83,307.18 398.91,309.70 402.00,312.21 405.09,314.71 408.17,317.20 411.26,319.68 414.34,322.15 417.43,324.62 420.51,327.07 423.60,329.53 426.69,331.98 429.77,334.42 432.86,336.87 435.94,339.33 439.03,341.79 442.11,344.26 445.20,346.75 448.29,349.25 451.37,351.78 454.46,354.33 457.54,356.92 460.63,359.55 463.71,362.23 466.80,364.97 469.89,367.77 472.97,370.66 476.06,373.63 479.14,376.72 482.23,379.93 485.31,383.29 488.40,386.82 491.49,390.55 494.57,394.52 497.66,398.76 500.74,403.34 503.83,408.30 506.91,413.74 510.00,419.74"/>
+<polyline fill="none" stroke="#9A3412" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" points="78.00,474.32 81.09,472.54 84.17,470.77 87.26,469.00 90.34,467.24 93.43,465.49 96.51,463.75 99.60,462.01 102.69,460.29 105.77,458.57 108.86,456.87 111.94,455.18 115.03,453.51 118.11,451.85 121.20,450.20 124.29,448.56 127.37,446.95 130.46,445.35 133.54,443.76 136.63,442.20 139.71,440.65 142.80,439.12 145.89,437.61 148.97,436.12 152.06,434.66 155.14,433.21 158.23,431.79 161.31,430.39 164.40,429.01 167.49,427.66 170.57,426.33 173.66,425.02 176.74,423.75 179.83,422.50 182.91,421.27 186.00,420.07 189.09,418.90 192.17,417.76 195.26,416.65 198.34,415.57 201.43,414.51 204.51,413.49 207.60,412.50 210.69,411.54 213.77,410.60 216.86,409.71 219.94,408.84 223.03,408.01 226.11,407.20 229.20,406.44 232.29,405.70 235.37,405.00 238.46,404.33 241.54,403.70 244.63,403.10 247.71,402.54 250.80,402.01 253.89,401.52 256.97,401.07 260.06,400.65 263.14,400.26 266.23,399.91 269.31,399.60 272.40,399.33 275.49,399.09 278.57,398.88 281.66,398.72 284.74,398.59 287.83,398.50 290.91,398.44 294.00,398.42 297.09,398.44 300.17,398.50 303.26,398.59 306.34,398.72 309.43,398.88 312.51,399.09 315.60,399.33 318.69,399.60 321.77,399.91 324.86,400.26 327.94,400.65 331.03,401.07 334.11,401.52 337.20,402.01 340.29,402.54 343.37,403.10 346.46,403.70 349.54,404.33 352.63,405.00 355.71,405.70 358.80,406.44 361.89,407.20 364.97,408.01 368.06,408.84 371.14,409.71 374.23,410.60 377.31,411.54 380.40,412.50 383.49,413.49 386.57,414.51 389.66,415.57 392.74,416.65 395.83,417.76 398.91,418.90 402.00,420.07 405.09,421.27 408.17,422.50 411.26,423.75 414.34,425.02 417.43,426.33 420.51,427.66 423.60,429.01 426.69,430.39 429.77,431.79 432.86,433.21 435.94,434.66 439.03,436.12 442.11,437.61 445.20,439.12 448.29,440.65 451.37,442.20 454.46,443.76 457.54,445.35 460.63,446.95 463.71,448.56 466.80,450.20 469.89,451.85 472.97,453.51 476.06,455.18 479.14,456.87 482.23,458.57 485.31,460.29 488.40,462.01 491.49,463.75 494.57,465.49 497.66,467.24 500.74,469.00 503.83,470.77 506.91,472.54 510.00,474.32"/>
+<line x1="383.49" y1="413.49" x2="383.49" y2="296.94" stroke="#1F6E5C" stroke-width="2.4"/>
+<circle cx="383.49" cy="413.49" r="3.8" fill="#9A3412" stroke="#FFFFFF" stroke-width="1.3"/>
+<circle cx="383.49" cy="296.94" r="3.8" fill="#123B5D" stroke="#FFFFFF" stroke-width="1.3"/>
+<rect x="268" y="108" width="230" height="72" rx="4" fill="#FAF9F6" stroke="#CBC6BA" stroke-width="0.9"/>
+<line x1="278" y1="124" x2="302" y2="124" stroke="#5B4B8A" stroke-width="2.2" stroke-dasharray="6,4"/>
+<text x="310" y="127.5" fill="#16181D" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="9.8">q''_CHF,EU (W-3 Uniform)</text>
+<line x1="278" y1="144" x2="302" y2="144" stroke="#123B5D" stroke-width="2.2"/>
+<text x="310" y="147.5" fill="#16181D" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="9.8">q''_CHF,NU (Tong F-Factor)</text>
+<line x1="278" y1="164" x2="302" y2="164" stroke="#9A3412" stroke-width="2.2"/>
+<text x="310" y="167.5" fill="#16181D" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="9.8">q''(z) Local Hot-Rod Flux</text>
+<rect x="582" y="96" width="428" height="390" fill="#FFFFFF" stroke="#16181D" stroke-width="1.1"/>
+<line x1="582.00" y1="486" x2="582.00" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="582.00" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">0.0</text>
+<line x1="687.25" y1="96" x2="687.25" y2="486" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="687.25" y1="486" x2="687.25" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="687.25" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">0.9</text>
+<line x1="796.00" y1="96" x2="796.00" y2="486" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="796.00" y1="486" x2="796.00" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="796.00" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">1.8</text>
+<line x1="897.74" y1="96" x2="897.74" y2="486" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="897.74" y1="486" x2="897.74" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="897.74" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">2.7</text>
+<line x1="1010.00" y1="486" x2="1010.00" y2="490.5" stroke="#16181D" stroke-width="1"/>
+<text x="1010.00" y="504" text-anchor="middle" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">3.7</text>
+<line x1="577.5" y1="486.00" x2="582" y2="486.00" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="489.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">0.0</text>
+<line x1="582" y1="437.25" x2="1010" y2="437.25" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="437.25" x2="582" y2="437.25" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="440.75" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">1.0</text>
+<line x1="582" y1="422.62" x2="1010" y2="422.62" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="422.62" x2="582" y2="422.62" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="426.12" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">1.3</text>
+<line x1="582" y1="388.50" x2="1010" y2="388.50" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="388.50" x2="582" y2="388.50" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="392.00" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">2.0</text>
+<line x1="582" y1="339.75" x2="1010" y2="339.75" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="339.75" x2="582" y2="339.75" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="343.25" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">3.0</text>
+<line x1="582" y1="291.00" x2="1010" y2="291.00" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="291.00" x2="582" y2="291.00" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="294.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">4.0</text>
+<line x1="582" y1="242.25" x2="1010" y2="242.25" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="242.25" x2="582" y2="242.25" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="245.75" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">5.0</text>
+<line x1="582" y1="193.50" x2="1010" y2="193.50" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="193.50" x2="582" y2="193.50" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="197.00" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">6.0</text>
+<line x1="582" y1="144.75" x2="1010" y2="144.75" stroke="#E5E2DA" stroke-width="0.9"/>
+<line x1="577.5" y1="144.75" x2="582" y2="144.75" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="148.25" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">7.0</text>
+<line x1="577.5" y1="96.00" x2="582" y2="96.00" stroke="#16181D" stroke-width="1"/>
+<text x="574" y="99.50" text-anchor="end" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10.2">8.0</text>
+<text x="796.00" y="523" text-anchor="middle" fill="#16181D" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Axial Core Elevation z [m]</text>
+<text x="534.00" y="291.00" text-anchor="middle" fill="#16181D" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" transform="rotate(-90 534.00 291.00)">Departure from Nucleate Boiling Ratio (DNBR)</text>
+<text x="796" y="86" text-anchor="middle" fill="#16181D" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">(b) Axial DNBR(z) Margin &amp; Upper-Core Shift</text>
+<rect x="583" y="422.62" width="426" height="63.38" fill="#B91C1C" opacity="0.09"/>
+<line x1="582" y1="422.62" x2="1010" y2="422.62" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="6,4"/>
+<text x="592" y="438.62" fill="#B91C1C" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700">NRC / NNSA DNB DESIGN LIMIT = 1.30</text>
+<line x1="796.00" y1="96" x2="796.00" y2="486" stroke="#6B7280" stroke-width="1" stroke-dasharray="3,4" opacity="0.75"/>
+<polyline fill="none" stroke="#123B5D" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" points="649.26,96.00 652.31,96.00 655.37,103.69 658.43,116.97 661.49,129.36 664.54,140.94 667.60,151.79 670.66,161.97 673.71,171.54 676.77,180.56 679.83,189.06 682.89,197.10 685.94,204.70 689.00,211.91 692.06,218.74 695.11,225.23 698.17,231.40 701.23,237.27 704.29,242.87 707.34,248.21 710.40,253.30 713.46,258.17 716.51,262.82 719.57,267.28 722.63,271.54 725.69,275.62 728.74,279.54 731.80,283.30 734.86,286.90 737.91,290.36 740.97,293.68 744.03,296.88 747.09,299.95 750.14,302.90 753.20,305.74 756.26,308.48 759.31,311.11 762.37,313.64 765.43,316.07 768.49,318.42 771.54,320.68 774.60,322.85 777.66,324.94 780.71,326.95 783.77,328.89 786.83,330.75 789.89,332.55 792.94,334.27 796.00,335.92 799.06,337.51 802.11,339.04 805.17,340.50 808.23,341.90 811.29,343.25 814.34,344.53 817.40,345.76 820.46,346.93 823.51,348.04 826.57,349.10 829.63,350.10 832.69,351.05 835.74,351.95 838.80,352.79 841.86,353.58 844.91,354.31 847.97,355.00 851.03,355.62 854.09,356.20 857.14,356.72 860.20,357.19 863.26,357.61 866.31,357.96 869.37,358.26 872.43,358.51 875.49,358.70 878.54,358.82 881.60,358.89 884.66,358.89 887.71,358.83 890.77,358.71 893.83,358.51 896.89,358.25 899.94,357.91 903.00,357.49 906.06,357.00 909.11,356.42 912.17,355.76 915.23,355.01 918.29,354.16 921.34,353.21 924.40,352.15 927.46,350.99 930.51,349.70 933.57,348.29 936.63,346.74 939.69,345.05 942.74,343.20 945.80,341.19 948.86,339.00 951.91,336.62 954.97,334.03 958.03,331.22 961.09,328.16 964.14,324.83 967.20,321.20 970.26,317.25 973.31,312.94 976.37,308.24 979.43,303.09 982.49,297.45 985.54,291.26 988.60,284.44 991.66,276.90 994.71,268.56 997.77,259.28 1000.83,248.93 1003.89,237.32 1006.94,224.23 1010.00,209.38"/>
+<circle cx="884.66" cy="358.89" r="5.5" fill="#1F6E5C" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="706.66" y="252.89" width="218" height="72" rx="4" fill="#FFFFFF" stroke="#1F6E5C" stroke-width="1.2"/>
+<text x="718.66" y="272.89" fill="#1F6E5C" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700">MDNBR = 2.607 (NOMINAL)</text>
+<text x="718.66" y="290.89" fill="#16181D" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="9.8">Elevation: z = 2.59 m (z/H = 0.71)</text>
+<text x="718.66" y="306.89" fill="#4B5563" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="9.6">Tong F = 1.076 · Shift +0.76 m</text>
+<line x1="860.66" y1="324.89" x2="884.66" y2="351.89" stroke="#1F6E5C" stroke-width="1.2"/>
+</svg>

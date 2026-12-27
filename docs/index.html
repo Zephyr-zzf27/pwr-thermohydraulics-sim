@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HPR1000 PWR Thermal-Hydraulics &amp; DNBR Analysis | Zefeng Zhang</title>
+  <meta name="description" content="Pressurized Water Reactor (PWR) subchannel thermal-hydraulics, cylindrical fuel-pin heat conduction, W-3 DNBR safety margin, and LOFA transient simulator grounded in Yu Ping'an, Todreas &amp; Kazimi, IAPWS-IF97, Fink (2000), and Tong (1967)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Academic Navigation Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="2" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="3 2" />
+          <circle cx="12" cy="12" r="6.4" stroke="var(--text-dim)" stroke-width="1.4" />
+          <circle cx="12" cy="12" r="4.0" fill="var(--terracotta)" fill-opacity="0.22" stroke="var(--terracotta)" stroke-width="1.4" />
+          <circle cx="12" cy="12" r="1.4" fill="var(--terracotta)" />
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">
+          <span data-i18n="brandTitle">HPR1000 PWR Thermal-Hydraulics</span>
+          <span id="globalStatusPill" class="status-pill">NOMINAL</span>
+        </div>
+        <div class="brand-sub" data-i18n="brandSub">
+          于平安《核反应堆热工分析》· Todreas–Kazimi · IAPWS-IF97 · W-3
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist">
+      <button class="tab-btn active" id="tabBtnSim" data-tab="sim" role="tab" aria-selected="true">
+        <span data-i18n="tabSim">Subchannel &amp; LOFA Solver</span>
+      </button>
+      <button class="tab-btn" id="tabBtnReader" data-tab="reader" role="tab" aria-selected="false">
+        <span data-i18n="tabReader">Monograph Notes (08)</span>
+      </button>
+    </nav>
+
+    <div class="topbar-actions">
+      <button id="langToggle" class="icon-btn" title="Switch Language / 切换中英文">中文 / EN</button>
+      <button id="themeToggle" class="icon-btn" title="Toggle Light / Dark Theme">Dark</button>
+      <a class="icon-btn" href="https://zephyr-zzf27.github.io/" target="_blank" rel="noopener">
+        <span data-i18n="portalLink">Portal ↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- ====================================================================
+         TAB 1: SUBCHANNEL, FUEL CONDUCTION & LOFA TRANSIENT SOLVER
+         ==================================================================== -->
+    <section id="viewSim" class="view-panel active">
+      <!-- Top 4 Monograph Telemetry Cards -->
+      <div class="gauges-grid">
+        <!-- Card 1: MDNBR -->
+        <div class="gauge-card state-ok" id="cardMdnbr">
+          <svg class="gauge-ring" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="26" fill="none" stroke="var(--border)" stroke-width="3.2" />
+            <circle id="arcMdnbr" cx="32" cy="32" r="26" fill="none" stroke="var(--pine)" stroke-width="3.2"
+              stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="45" transform="rotate(-90 32 32)" />
+            <text id="ringTxtMdnbr" x="32" y="36" text-anchor="middle" fill="var(--text)" font-family="var(--font-mono)" font-size="11" font-weight="600">2.61</text>
+          </svg>
+          <div class="gauge-body">
+            <div class="gauge-label">
+              <span data-i18n="gMdnbrLabel">MDNBR (W-3 + Tong F)</span>
+              <span class="mini-tag" id="badgeMdnbr">NOMINAL</span>
+            </div>
+            <div class="gauge-value" id="valMdnbr">2.607</div>
+            <div class="gauge-sub" id="subMdnbr">z = 2.56 m (70% H) · Limit ≥ 1.30</div>
+          </div>
+        </div>
+
+        <!-- Card 2: Peak Fuel Centerline -->
+        <div class="gauge-card state-accent" id="cardFuel">
+          <svg class="gauge-ring" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="26" fill="none" stroke="var(--border)" stroke-width="3.2" />
+            <circle id="arcFuel" cx="32" cy="32" r="26" fill="none" stroke="var(--terracotta)" stroke-width="3.2"
+              stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="50" transform="rotate(-90 32 32)" />
+            <text id="ringTxtFuel" x="32" y="36" text-anchor="middle" fill="var(--text)" font-family="var(--font-mono)" font-size="10.5" font-weight="600">69%</text>
+          </svg>
+          <div class="gauge-body">
+            <div class="gauge-label">
+              <span data-i18n="gFuelLabel">Peak UO₂ Centerline</span>
+              <span class="mini-tag" id="badgeFuel">&lt; 2800 °C</span>
+            </div>
+            <div class="gauge-value" id="valFuel">1939 °C</div>
+            <div class="gauge-sub" id="subFuel">Margin 861 °C · q'_max 40.2 kW/m</div>
+          </div>
+        </div>
+
+        <!-- Card 3: Peak Cladding Temp (PCT) -->
+        <div class="gauge-card state-accent" id="cardClad">
+          <svg class="gauge-ring" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="26" fill="none" stroke="var(--border)" stroke-width="3.2" />
+            <circle id="arcClad" cx="32" cy="32" r="26" fill="none" stroke="var(--accent)" stroke-width="3.2"
+              stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="115" transform="rotate(-90 32 32)" />
+            <text id="ringTxtClad" x="32" y="36" text-anchor="middle" fill="var(--text)" font-family="var(--font-mono)" font-size="10.5" font-weight="600">29%</text>
+          </svg>
+          <div class="gauge-body">
+            <div class="gauge-label">
+              <span data-i18n="gCladLabel">Peak Cladding Temp</span>
+              <span class="mini-tag" id="badgeClad">SNB</span>
+            </div>
+            <div class="gauge-value" id="valClad">349.2 °C</div>
+            <div class="gauge-sub" id="subClad">10 CFR 50.46 &lt; 1204 °C · Zr-4</div>
+          </div>
+        </div>
+
+        <!-- Card 4: Outlet Subcooling Margin -->
+        <div class="gauge-card state-ok" id="cardSubcool">
+          <svg class="gauge-ring" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="26" fill="none" stroke="var(--border)" stroke-width="3.2" />
+            <circle id="arcSubcool" cx="32" cy="32" r="26" fill="none" stroke="var(--accent)" stroke-width="3.2"
+              stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="90" transform="rotate(-90 32 32)" />
+            <text id="ringTxtSubcool" x="32" y="36" text-anchor="middle" fill="var(--text)" font-family="var(--font-mono)" font-size="10.5" font-weight="600">345°</text>
+          </svg>
+          <div class="gauge-body">
+            <div class="gauge-label">
+              <span data-i18n="gSubcoolLabel">Outlet Subcooling ΔT</span>
+              <span class="mini-tag" id="badgeSubcool">15.5 MPa</span>
+            </div>
+            <div class="gauge-value" id="valSubcool">1.8 °C</div>
+            <div class="gauge-sub" id="subSubcool">T_out 343.0 °C · T_sat 344.8 °C</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Split: Left Parameter Controls + Right 3 Scientific Plots -->
+      <div class="control-workspace">
+        <!-- LEFT PARAMETER DECK -->
+        <aside class="console-deck">
+          <!-- Primary Operating Parameters Card -->
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title"><span class="section-idx">01</span><span data-i18n="consoleTitle">Primary Loop Parameters</span></div>
+              <span class="card-meta" id="metaPowerMw">3050 MWth</span>
+            </div>
+            <div class="console-section">
+              <div class="preset-grid">
+                <button class="preset-btn active" data-preset="nominal" data-i18n="preNominal">HPR1000 Nominal</button>
+                <button class="preset-btn" data-preset="overpower" data-i18n="preOverpower">125% Overpower</button>
+                <button class="preset-btn" data-preset="depress" data-i18n="preDepress">12.5 MPa Depress.</button>
+                <button class="preset-btn" data-preset="peaked" data-i18n="prePeaked">High Peak (Fz 1.68)</button>
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-row">
+                  <span class="slider-label" data-i18n="slPower">Core Thermal Power</span>
+                  <span class="slider-val" id="outPower">100% (3050 MW)</span>
+                </div>
+                <input id="slPower" type="range" min="50" max="130" step="1" value="100" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-row">
+                  <span class="slider-label" data-i18n="slPressure">System Pressure P</span>
+                  <span class="slider-val" id="outPressure">15.5 MPa</span>
+                </div>
+                <input id="slPressure" type="range" min="12.0" max="17.0" step="0.1" value="15.5" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-row">
+                  <span class="slider-label" data-i18n="slFlow">Primary Coolant Flow</span>
+                  <span class="slider-val" id="outFlow">100% (3604 kg/m²s)</span>
+                </div>
+                <input id="slFlow" type="range" min="40" max="120" step="1" value="100" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-row">
+                  <span class="slider-label" data-i18n="slTin">Core Inlet Temp T_in</span>
+                  <span class="slider-val" id="outTin">291.5 °C</span>
+                </div>
+                <input id="slTin" type="range" min="275.0" max="305.0" step="0.5" value="291.5" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-row">
+                  <span class="slider-label" data-i18n="slFz">Axial Peaking F_z</span>
+                  <span class="slider-val" id="outFz">1.45</span>
+                </div>
+                <input id="slFz" type="range" min="1.10" max="1.75" step="0.01" value="1.45" />
+              </div>
+
+              <div class="toggle-row">
+                <span data-i18n="channelMode">Channel Model</span>
+                <div class="seg-mini">
+                  <button id="btnChHot" class="active" data-i18n="chHot">Hot (FΔH 1.55)</button>
+                  <button id="btnChAvg" data-i18n="chAvg">Avg (1.00)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- LOFA & SCRAM Transient Console -->
+          <div class="card emergency-card">
+            <div class="card-head">
+              <div class="card-title">
+                <span class="section-idx">02</span>
+                <span data-i18n="emergTitle">LOFA &amp; SCRAM Transient</span>
+              </div>
+              <span class="card-meta" id="transientClock">t = 0.0 s</span>
+            </div>
+            <div class="console-section">
+              <div class="checkbox-row">
+                <label>
+                  <input type="checkbox" id="chkAutoScram" checked />
+                  <span data-i18n="chkAutoScram">Auto RPS Low-Flow SCRAM (1.8 s)</span>
+                </label>
+              </div>
+              <div class="btn-stack">
+                <button id="btnTriggerLofa" class="action-btn btn-lofa">
+                  <span>LOFA</span>
+                  <small data-i18n="btnLofaSub">RCP Pump Trip</small>
+                </button>
+                <button id="btnScram" class="action-btn btn-scram">
+                  <span>SCRAM</span>
+                  <small data-i18n="btnScramSub">Rod Drop -10$</small>
+                </button>
+                <button id="btnReset" class="action-btn btn-reset">
+                  <span data-i18n="btnReset">Reset Nominal Steady State</span>
+                </button>
+              </div>
+
+              <div class="transient-telemetry">
+                <div class="telem-box">
+                  <span class="k" data-i18n="telFlow">RCP Flow</span>
+                  <span class="v" id="telFlow">100.0%</span>
+                </div>
+                <div class="telem-box">
+                  <span class="k" data-i18n="telNuc">Nuc Power</span>
+                  <span class="v" id="telNuc">100.0%</span>
+                </div>
+                <div class="telem-box">
+                  <span class="k" data-i18n="telFlux">Pin Flux</span>
+                  <span class="v" id="telFlux">100.0%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- RIGHT 3 SYNCHRONIZED SCIENTIFIC CANVASES -->
+        <div class="observatory-grid">
+          <!-- Canvas 1: Radial Fuel Pin Cross-Section -->
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title"><span data-i18n="vizPinTitle">Radial Fuel Pin Cross-Section</span></div>
+              <span class="card-meta" id="pinElevLabel">z = 1.83 m (Peak)</span>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="canvasPin" class="canvas-pin"></canvas>
+            </div>
+            <div class="pin-footer">
+              <div class="pin-stat"><span>T_cl (UO₂)</span><strong id="pTcl" style="color: var(--terracotta);">1939 °C</strong></div>
+              <div class="pin-stat"><span>T_fs (Gap)</span><strong id="pTfs" style="color: var(--ochre);">659 °C</strong></div>
+              <div class="pin-stat"><span>T_co (Zr-4)</span><strong id="pTco" style="color: var(--crimson);">349 °C</strong></div>
+              <div class="pin-stat"><span>T_b (H₂O)</span><strong id="pTb" style="color: var(--accent);">321 °C</strong></div>
+            </div>
+          </div>
+
+          <!-- Canvas 2: Axial Temperature Profiles -->
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title"><span data-i18n="vizAxialTitle">Axial Temperature Profiles T(z)</span></div>
+              <span class="card-meta" data-i18n="vizAxialHint">Inspect elevation z</span>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="canvasAxial" class="canvas-axial"></canvas>
+              <div id="axialHud" class="hover-hud"></div>
+            </div>
+          </div>
+
+          <!-- Canvas 3: W-3 CHF & DNBR(z) / LOFA Trace -->
+          <div class="card span-2">
+            <div class="card-head">
+              <div class="card-title"><span id="dnbrPanelTitle" data-i18n="vizDnbrTitle">W-3 Critical Heat Flux &amp; DNBR(z) Margin</span></div>
+              <div class="seg-mini">
+                <button id="btnModeDnbr" class="active" data-i18n="modeAxialDnbr">Axial DNBR &amp; CHF</button>
+                <button id="btnModeTrans" data-i18n="modeTransient">LOFA Transient Trace</button>
+              </div>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="canvasDnbr" class="canvas-dnbr"></canvas>
+              <div id="dnbrHud" class="hover-hud"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TAB 2: 8-CHAPTER THERMAL-HYDRAULICS MONOGRAPH READER
+         ==================================================================== -->
+    <section id="viewReader" class="view-panel">
+      <div class="reader-layout">
+        <aside class="card reader-sidebar">
+          <div class="search-box">
+            <input id="noteSearch" type="search" placeholder="Filter chapters, W-3, LOFA, Dittus-Boelter..." />
+          </div>
+          <div id="chapterList" class="chapter-list"></div>
+        </aside>
+
+        <article class="card reader-article-card">
+          <div class="reader-meta-bar">
+            <span id="readerBreadcrumb">Chapter 01 / 08</span>
+            <span id="readerReadTime">~6 min · Offline KaTeX</span>
+          </div>
+          <div id="readerBody" class="markdown-body"></div>
+          <div class="reader-nav-footer">
+            <button id="btnPrevCh" class="nav-ch-btn">← Previous Chapter</button>
+            <button id="btnNextCh" class="nav-ch-btn">Next Chapter →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Figure Zoom Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <img id="lightboxImg" src="" alt="Enlarged vector figure" />
+  </div>
+
+  <footer class="app-footer">
+    <div>
+      <strong>Zefeng Zhang (张泽峰 · Zephyr-zzf27)</strong> · Harbin Engineering University · Nuclear Engineering &amp; Nuclear Technology (2025)
+    </div>
+    <div>
+      <a href="https://github.com/Zephyr-zzf27/pwr-thermohydraulics-sim" target="_blank" rel="noopener">Repository</a>
+      ·
+      <a href="https://zephyr-zzf27.github.io/" target="_blank" rel="noopener">zephyr-zzf27.github.io</a>
+      · MIT License 2026
+    </div>
+  </footer>
+
+  <!-- Offline Vendored Math & Markdown Libraries -->
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/katex/auto-render.min.js"></script>
+  <script src="vendor/marked/marked.umd.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
