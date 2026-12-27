@@ -542,7 +542,7 @@
   // =========================================================================
 
   const state = {
-    lang: "en",
+    lang: (new URLSearchParams(window.location.search).get("lang") === "zh" ? "zh" : (localStorage.getItem("pwr_lang") || "en")),
     theme: "light",
     activeTab: "sim",
     dnbrViewMode: "axial", // "axial" | "transient"
@@ -2015,6 +2015,7 @@
 
   function applyLanguage() {
     const dict = I18N[state.lang];
+    try { localStorage.setItem("pwr_lang", state.lang); } catch {}
     document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
