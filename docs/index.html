@@ -45,8 +45,8 @@
 
     <div class="topbar-actions">
       <button id="langToggle" class="icon-btn" title="Switch Language / 切换中英文">中文 / EN</button>
-      <button id="themeToggle" class="icon-btn" title="Toggle Light / Dark Theme">Dark</button>
-      <a class="icon-btn" href="https://zephyr-zzf27.github.io/" target="_blank" rel="noopener">
+      <button id="themeToggle" class="icon-btn" data-i18n-title="themeTitle" title="Toggle Light / Dark Theme">Dark</button>
+      <a id="portalBackLink" class="icon-btn" href="https://zephyr-zzf27.github.io/" target="_blank" rel="noopener">
         <span data-i18n="portalLink">Portal ↗</span>
       </a>
     </div>
@@ -260,10 +260,10 @@
               <canvas id="canvasPin" class="canvas-pin"></canvas>
             </div>
             <div class="pin-footer">
-              <div class="pin-stat"><span>T_cl (UO₂)</span><strong id="pTcl" style="color: var(--terracotta);">1939 °C</strong></div>
-              <div class="pin-stat"><span>T_fs (Gap)</span><strong id="pTfs" style="color: var(--ochre);">659 °C</strong></div>
-              <div class="pin-stat"><span>T_co (Zr-4)</span><strong id="pTco" style="color: var(--crimson);">349 °C</strong></div>
-              <div class="pin-stat"><span>T_b (H₂O)</span><strong id="pTb" style="color: var(--accent);">321 °C</strong></div>
+              <div class="pin-stat"><span data-i18n="pinTclLbl">T_cl (UO₂)</span><strong id="pTcl" style="color: var(--terracotta);">1939 °C</strong></div>
+              <div class="pin-stat"><span data-i18n="pinTfsLbl">T_fs (Gap)</span><strong id="pTfs" style="color: var(--ochre);">659 °C</strong></div>
+              <div class="pin-stat"><span data-i18n="pinTcoLbl">T_co (Zr-4)</span><strong id="pTco" style="color: var(--crimson);">349 °C</strong></div>
+              <div class="pin-stat"><span data-i18n="pinTbLbl">T_b (H₂O)</span><strong id="pTb" style="color: var(--accent);">321 °C</strong></div>
             </div>
           </div>
 
@@ -304,7 +304,7 @@
       <div class="reader-layout">
         <aside class="card reader-sidebar">
           <div class="search-box">
-            <input id="noteSearch" type="search" placeholder="Filter chapters, W-3, LOFA, Dittus-Boelter..." />
+            <input id="noteSearch" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Filter chapters, W-3, LOFA, Dittus-Boelter..." />
           </div>
           <div id="chapterList" class="chapter-list"></div>
         </aside>
@@ -316,8 +316,8 @@
           </div>
           <div id="readerBody" class="markdown-body"></div>
           <div class="reader-nav-footer">
-            <button id="btnPrevCh" class="nav-ch-btn">← Previous Chapter</button>
-            <button id="btnNextCh" class="nav-ch-btn">Next Chapter →</button>
+            <button id="btnPrevCh" class="nav-ch-btn" data-i18n="prevCh">← Previous Chapter</button>
+            <button id="btnNextCh" class="nav-ch-btn" data-i18n="nextCh">Next Chapter →</button>
           </div>
         </article>
       </div>
@@ -331,13 +331,13 @@
 
   <footer class="app-footer">
     <div>
-      <strong>Zefeng Zhang (张泽峰 · Zephyr-zzf27)</strong> · Harbin Engineering University · Nuclear Engineering &amp; Nuclear Technology (2025)
+      <strong data-i18n="footerAuthor">Zefeng Zhang (张泽峰 · Zephyr-zzf27)</strong> · <span data-i18n="footerAffil">Harbin Engineering University · Nuclear Engineering &amp; Nuclear Technology (2025)</span>
     </div>
     <div>
-      <a href="https://github.com/Zephyr-zzf27/pwr-thermohydraulics-sim" target="_blank" rel="noopener">Repository</a>
+      <a href="https://github.com/Zephyr-zzf27/pwr-thermohydraulics-sim" target="_blank" rel="noopener" data-i18n="footerRepo">Repository</a>
       ·
-      <a href="https://zephyr-zzf27.github.io/" target="_blank" rel="noopener">zephyr-zzf27.github.io</a>
-      · MIT License 2026
+      <a id="footerPortalLink" href="https://zephyr-zzf27.github.io/" target="_blank" rel="noopener">zephyr-zzf27.github.io</a>
+      · <span data-i18n="footerLicense">MIT License 2026</span>
     </div>
   </footer>
 

@@ -4,7 +4,8 @@
  * 1. Copies offline KaTeX (JS, CSS, fonts, auto-render) & Marked into `docs/vendor/`
  *    so math and Markdown render 100% reliably offline & on GitHub Pages with ZERO CDN risk.
  * 2. Copies generated vector SVG figures from `assets/figures/` to `docs/figures/`.
- * 3. Bundles all 8 illustrated chapters from `notes/` into `docs/data.js`.
+ * 3. Bundles all 8 illustrated bilingual chapters from `notes/` (EN) & `notes-zh/` (ZH)
+ *    into `docs/data.js`.
  * 4. Writes `docs/.nojekyll`.
  *
  * Author: Zefeng Zhang (Zephyr-zzf27), Harbin Engineering University
@@ -20,6 +21,7 @@ const __dirname = path.dirname(__filename);
 const ROOT = __dirname;
 const DOCS_DIR = path.join(ROOT, "docs");
 const NOTES_DIR = path.join(ROOT, "notes");
+const NOTES_ZH_DIR = path.join(ROOT, "notes-zh");
 const FIGURES_SRC = path.join(ROOT, "assets", "figures");
 const FIGURES_DST = path.join(DOCS_DIR, "figures");
 const VENDOR_DST = path.join(DOCS_DIR, "vendor");
@@ -50,7 +52,7 @@ const CHAPTER_META = [
     file: "03-convection-and-dittus-boelter.md",
     num: "03",
     enTitle: "Subchannel Forced Convection & Dittus–Boelter",
-    zhTitle: "子通道强迫对流换热与 Dittus–Boelter",
+    zhTitle: "子通道强迫对流换热与 Dittus–Boelter 关系式",
     enTag: "Re · Pr · Nu · Dh",
     zhTag: "湍流对流 · 水力直径",
     readMin: 6,
@@ -59,9 +61,9 @@ const CHAPTER_META = [
     file: "04-two-phase-flow-and-boiling.md",
     num: "04",
     enTitle: "Two-Phase Flow, Boiling Curve & Subcooled Boiling",
-    zhTitle: "两相流动、沸腾曲线与过冷核态沸腾",
+    zhTitle: "两相流动、沸腾曲线与过冷泡核沸腾",
     enTag: "Nukiyama · ONB · Thom",
-    zhTag: "核态沸腾 · Thom 关联式",
+    zhTag: "泡核沸腾 · Thom 关系式",
     readMin: 7,
   },
   {
@@ -70,7 +72,7 @@ const CHAPTER_META = [
     enTitle: "Critical Heat Flux (CHF), W-3 Correlation & DNBR Margin",
     zhTitle: "临界热流密度（CHF）、W-3 与 DNBR 安全裕量",
     enTag: "W-3 · Tong F-Factor",
-    zhTag: "偏离泡核沸腾 · 上半堆芯偏移",
+    zhTag: "偏离泡核沸腾 · Tong F 因子",
     readMin: 8,
   },
   {
@@ -86,7 +88,7 @@ const CHAPTER_META = [
     file: "07-lofa-and-decay-heat-transients.md",
     num: "07",
     enTitle: "LOFA Pump Coastdown, SCRAM & Decay Heat Transients",
-    zhTitle: "失流事故（LOFA）、主泵惰转与衰变热瞬态",
+    zhTitle: "失流事故（LOFA）、主泵惰转与停堆衰变热",
     enTag: "Flywheel · ANS-5.1 · PCT",
     zhTag: "主泵惰转 · 停堆衰变热",
     readMin: 8,
@@ -156,16 +158,23 @@ function copyFigures() {
 function bundleNotes() {
   const chapters = CHAPTER_META.map((meta) => {
     const fullPath = path.join(NOTES_DIR, meta.file);
+    const fullPathZh = path.join(NOTES_ZH_DIR, meta.file);
     if (!fs.existsSync(fullPath)) {
-      throw new Error(`Missing note chapter: ${fullPath}`);
+      throw new Error(`Missing English note chapter: ${fullPath}`);
+    }
+    if (!fs.existsSync(fullPathZh)) {
+      throw new Error(`Missing Chinese note chapter: ${fullPathZh}`);
     }
     const rawMd = fs.readFileSync(fullPath, "utf-8");
+    const rawMdZh = fs.readFileSync(fullPathZh, "utf-8");
     // Rewrite relative SVG paths for standalone GitHub Pages docs/ root
     const webMd = rawMd.replace(/\(\.\.\/assets\/figures\//g, "(figures/");
+    const webMdZh = rawMdZh.replace(/\(\.\.\/assets\/figures\//g, "(figures/");
     return {
       ...meta,
       id: meta.file.replace(/\.md$/, ""),
       markdown: webMd,
+      markdownZh: webMdZh,
     };
   });
 
@@ -176,7 +185,9 @@ function bundleNotes() {
   ensureDir(DOCS_DIR);
   fs.writeFileSync(path.join(DOCS_DIR, "data.js"), payload, "utf-8");
   fs.writeFileSync(path.join(DOCS_DIR, ".nojekyll"), "", "utf-8");
-  console.log(`[OK] Bundled ${chapters.length} chapters into docs/data.js (${Buffer.byteLength(payload).toLocaleString()} bytes)`);
+  console.log(
+    `[OK] Bundled ${chapters.length} bilingual EN/ZH chapters into docs/data.js (${Buffer.byteLength(payload).toLocaleString()} bytes)`
+  );
 }
 
 function main() {

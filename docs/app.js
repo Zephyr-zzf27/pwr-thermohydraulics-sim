@@ -436,11 +436,13 @@
 
   const I18N = {
     en: {
+      pageTitle: "HPR1000 PWR Thermal-Hydraulics & DNBR Analysis | Zefeng Zhang",
       brandTitle: "HPR1000 PWR Thermal-Hydraulics",
-      brandSub: "于平安《核反应堆热工分析》· Todreas–Kazimi · IAPWS-IF97 · W-3",
+      brandSub: "Yu Ping'an · Yan Changqi · Todreas–Kazimi · IAPWS-IF97 · W-3",
       tabSim: "Subchannel & LOFA Solver",
       tabReader: "Monograph Notes (08)",
       portalLink: "Portal ↗",
+      themeTitle: "Toggle Light / Dark Theme",
       gMdnbrLabel: "MDNBR (W-3 + Tong F)",
       gFuelLabel: "Peak UO₂ Centerline",
       gCladLabel: "Peak Cladding Temp",
@@ -473,7 +475,12 @@
       vizTransTitle: "LOFA & SCRAM Transient Response",
       modeAxialDnbr: "Axial DNBR & CHF",
       modeTransient: "LOFA Transient Trace",
+      pinTclLbl: "T_cl (UO₂)",
+      pinTfsLbl: "T_fs (Gap)",
+      pinTcoLbl: "T_co (Zr-4)",
+      pinTbLbl: "T_b (H₂O)",
       searchPlaceholder: "Filter chapters, W-3, LOFA, Dittus-Boelter...",
+      noMatchingCh: "No matching chapters found.",
       prevCh: "← Previous Chapter",
       nextCh: "Next Chapter →",
       themeLight: "Light",
@@ -483,15 +490,53 @@
       statusBreach: "DNB BREACH",
       statusScram: "SCRAMMED",
       statusLofa: "LOFA ACTIVE",
+      badgeFilmBoil: "FILM BOIL",
+      badgeSnb: "SNB",
+      badgeSinglePhase: "1-PHASE",
+      satPrefix: "SAT",
+      elevCursor: "Cursor",
+      elevPeak: "Peak",
+      pinCoreCenter: "UO₂ r = 0",
+      regFilmBoil: "DNB FILM BOILING",
+      regSnb: "SUBCOOLED BOILING",
+      regSinglePhase: "SINGLE-PHASE CONVECTION",
+      axYLabel: "T [°C]",
+      axLegTcl: "T_cl",
+      axLegTfs: "T_fs",
+      axLegTci: "T_ci",
+      axLegTco: "T_co",
+      axLegTb: "T_b",
+      axLegTsat: "T_sat",
+      axOnbPrefix: "ONB",
+      axMeltLabel: "UO₂ Melt 2800 °C",
+      axXLabel: "Axial Elevation z [m]",
+      dnbrLegDnbr: "DNBR(z)",
+      dnbrLegChf: "q''_CHF (W-3)",
+      dnbrLegFlux: "q''(z)",
+      dnbrLimitLabel: "NRC / NNSA Limit = 1.30",
+      dnbrMidplane: "Midplane z/H = 0.50",
+      transLegFlow: "Flow %",
+      transLegNuc: "Nuc Pwr %",
+      transLegFlux: "Pin Flux % (τ_f)",
+      transLegMdnbr: "MDNBR (Right)",
+      transLimitLabel: "MDNBR Limit = 1.30",
+      transXLabel: "Transient Time t [s]",
       transEmptyHint: "Select LOFA or SCRAM in Section 02 to record transient response.",
+      lightboxAlt: "Enlarged vector figure",
+      footerAuthor: "Zefeng Zhang (张泽峰 · Zephyr-zzf27)",
+      footerAffil: "Harbin Engineering University · Nuclear Engineering & Nuclear Technology (2025)",
+      footerRepo: "Repository",
+      footerLicense: "MIT License 2026",
     },
     zh: {
+      pageTitle: "华龙一号压水堆热工水力与 DNBR 安全分析 | 张泽峰",
       brandTitle: "华龙一号 压水堆热工水力分析",
-      brandSub: "于平安《核反应堆热工分析》· Todreas–Kazimi · IAPWS-IF97 · W-3",
+      brandSub: "于平安《核反应堆热工分析》· 阎昌琪《船用核动力装置》· IAPWS-IF97 · W-3",
       tabSim: "子通道与失流瞬态求解器",
       tabReader: "专题讲义 (08)",
       portalLink: "个人主页 ↗",
-      gMdnbrLabel: "最小烧毁比 MDNBR",
+      themeTitle: "切换浅色 / 深色主题",
+      gMdnbrLabel: "最小偏离泡核沸腾比 MDNBR",
       gFuelLabel: "UO₂ 燃料中心峰值温度",
       gCladLabel: "包壳峰值温度 PCT",
       gSubcoolLabel: "出口过冷度 ΔT_sub",
@@ -511,7 +556,7 @@
       emergTitle: "LOFA 失流与停堆瞬态",
       chkAutoScram: "低流量自动紧急停堆 (1.8 s)",
       btnLofaSub: "主泵断电惰转",
-      btnScramSub: "控制棒落棒停堆",
+      btnScramSub: "控制棒落棒 -10$",
       btnReset: "恢复额定稳态工况",
       telFlow: "主泵流量",
       telNuc: "核裂变功率",
@@ -523,7 +568,12 @@
       vizTransTitle: "LOFA 失流与停堆瞬态响应曲线",
       modeAxialDnbr: "轴向 DNBR 与 CHF",
       modeTransient: "LOFA 瞬态曲线",
-      searchPlaceholder: "筛选章节、W-3、Dittus-Boelter、失流事故...",
+      pinTclLbl: "中心 T_cl (UO₂)",
+      pinTfsLbl: "芯表 T_fs (气隙)",
+      pinTcoLbl: "包壳 T_co (锆-4)",
+      pinTbLbl: "主流 T_b (水)",
+      searchPlaceholder: "筛选章节、泡核沸腾、W-3、Dittus-Boelter、失流事故...",
+      noMatchingCh: "未找到匹配的讲义章节。",
       prevCh: "← 上一章",
       nextCh: "下一章 →",
       themeLight: "浅色",
@@ -533,16 +583,62 @@
       statusBreach: "DNB 越限",
       statusScram: "紧急停堆",
       statusLofa: "失流惰转中",
+      badgeFilmBoil: "膜态沸腾",
+      badgeSnb: "过冷沸腾",
+      badgeSinglePhase: "单相对流",
+      satPrefix: "饱和",
+      elevCursor: "光标",
+      elevPeak: "峰值",
+      pinCoreCenter: "UO₂ 中心 r = 0",
+      regFilmBoil: "DNB 膜态沸腾",
+      regSnb: "过冷泡核沸腾",
+      regSinglePhase: "单相强迫对流",
+      axYLabel: "温度 °C",
+      axLegTcl: "芯心",
+      axLegTfs: "芯表",
+      axLegTci: "壳内",
+      axLegTco: "壳外",
+      axLegTb: "主流",
+      axLegTsat: "饱和",
+      axOnbPrefix: "沸腾起始",
+      axMeltLabel: "UO₂ 熔点限值 2800 °C",
+      axXLabel: "堆芯轴向高度 z [m]",
+      dnbrLegDnbr: "DNBR(z) 裕量",
+      dnbrLegChf: "临界热流 q''_CHF (W-3)",
+      dnbrLegFlux: "实际热流 q''(z)",
+      dnbrLimitLabel: "NRC / NNSA 安全限值 = 1.30",
+      dnbrMidplane: "堆芯中平面 z/H = 0.50",
+      transLegFlow: "主泵流量 %",
+      transLegNuc: "核裂变功率 %",
+      transLegFlux: "棒面热流 % (τ_f)",
+      transLegMdnbr: "MDNBR (右轴)",
+      transLimitLabel: "MDNBR 安全限值 = 1.30",
+      transXLabel: "瞬态演化时间 t [s]",
       transEmptyHint: "请在左侧 02 节点击 LOFA 或 SCRAM 以记录瞬态响应曲线。",
+      lightboxAlt: "放大查看矢量图件",
+      footerAuthor: "张泽峰 (Zefeng Zhang · Zephyr-zzf27)",
+      footerAffil: "哈尔滨工程大学核科学与技术学院 · 核工程与核技术专业（2025 级）",
+      footerRepo: "源码仓库",
+      footerLicense: "MIT 开源协议 2026",
     },
   };
+
+  function resolveInitialLang() {
+    const q = new URLSearchParams(window.location.search).get("lang");
+    if (q === "zh" || q === "en") return q;
+    try {
+      const saved = localStorage.getItem("pwr_lang");
+      if (saved === "zh" || saved === "en") return saved;
+    } catch {}
+    return "en";
+  }
 
   // =========================================================================
   // 3. APPLICATION & TRANSIENT STATE
   // =========================================================================
 
   const state = {
-    lang: (new URLSearchParams(window.location.search).get("lang") === "zh" ? "zh" : (localStorage.getItem("pwr_lang") || "en")),
+    lang: resolveInitialLang(),
     theme: "light",
     activeTab: "sim",
     dnbrViewMode: "axial", // "axial" | "transient"
@@ -614,6 +710,8 @@
     viewReader: $("viewReader"),
     langToggle: $("langToggle"),
     themeToggle: $("themeToggle"),
+    portalBackLink: $("portalBackLink"),
+    footerPortalLink: $("footerPortalLink"),
     // Sliders
     slPower: $("slPower"),
     slPressure: $("slPressure"),
@@ -792,7 +890,9 @@
     const mdnbrStr = c.mdnbr > 99 ? ">99" : c.mdnbr.toFixed(3);
     els.valMdnbr.textContent = mdnbrStr;
     els.ringTxtMdnbr.textContent = c.mdnbr > 99 ? "99+" : c.mdnbr.toFixed(2);
-    els.subMdnbr.textContent = `z = ${c.mdnbrZ.toFixed(2)} m (${(c.mdnbrRel * 100).toFixed(0)}% H) · Limit ≥ 1.30`;
+    els.subMdnbr.textContent = state.lang === "zh"
+      ? `z = ${c.mdnbrZ.toFixed(2)} m (${(c.mdnbrRel * 100).toFixed(0)}% H) · 限值 ≥ 1.30`
+      : `z = ${c.mdnbrZ.toFixed(2)} m (${(c.mdnbrRel * 100).toFixed(0)}% H) · Limit ≥ 1.30`;
     let mdClass = "state-ok", mdColor = pal.pine, mdBadge = dict.statusNominal;
     if (c.mdnbr < 1.3) {
       mdClass = "state-danger"; mdColor = pal.crimson; mdBadge = dict.statusBreach;
@@ -807,7 +907,9 @@
     els.valFuel.textContent = `${c.maxTcl.toFixed(0)} °C`;
     const fuelPct = Math.min(c.maxTcl / 2800.0, 1.0);
     els.ringTxtFuel.textContent = `${Math.round(fuelPct * 100)}%`;
-    els.subFuel.textContent = `Margin ${Math.max(2800 - c.maxTcl, 0).toFixed(0)} °C · q'_max ${(c.maxQPrime / 1000).toFixed(1)} kW/m`;
+    els.subFuel.textContent = state.lang === "zh"
+      ? `熔化裕量 ${Math.max(2800 - c.maxTcl, 0).toFixed(0)} °C · q'_max ${(c.maxQPrime / 1000).toFixed(1)} kW/m`
+      : `Margin ${Math.max(2800 - c.maxTcl, 0).toFixed(0)} °C · q'_max ${(c.maxQPrime / 1000).toFixed(1)} kW/m`;
     const fuelClass = c.maxTcl >= 2800 ? "state-danger" : c.maxTcl >= 2350 ? "state-warn" : "state-accent";
     els.cardFuel.className = `gauge-card ${fuelClass}`;
     setRingArc(els.arcFuel, fuelPct, c.maxTcl >= 2800 ? pal.crimson : c.maxTcl >= 2350 ? pal.ochre : pal.terracotta);
@@ -817,20 +919,28 @@
     const pctFrac = Math.min(effPct / 1204.0, 1.0);
     els.ringTxtClad.textContent = `${Math.round(pctFrac * 100)}%`;
     const hasBoil = c.onbZ !== null;
-    const cladBadge = tr.cladDnbBoost > 25 ? "FILM BOIL" : hasBoil ? "SNB" : "1-PHASE";
+    const cladBadge = tr.cladDnbBoost > 25 ? dict.badgeFilmBoil : hasBoil ? dict.badgeSnb : dict.badgeSinglePhase;
     const cladClass = effPct > 1204 ? "state-danger" : tr.cladDnbBoost > 25 ? "state-warn" : "state-accent";
     els.cardClad.className = `gauge-card ${cladClass}`;
     els.badgeClad.textContent = cladBadge;
     els.subClad.textContent = tr.cladDnbBoost > 25
-      ? `Post-DNB Film Boiling (+${tr.cladDnbBoost.toFixed(0)} °C)`
-      : `10 CFR 50.46 < 1204 °C · ${hasBoil ? `ONB z=${c.onbZ.toFixed(2)} m` : "Single-Phase"}`;
+      ? (state.lang === "zh"
+        ? `DNB 后膜态沸腾 (+${tr.cladDnbBoost.toFixed(0)} °C)`
+        : `Post-DNB Film Boiling (+${tr.cladDnbBoost.toFixed(0)} °C)`)
+      : (state.lang === "zh"
+        ? `10 CFR 50.46 < 1204 °C · ${hasBoil ? `沸腾起始 z=${c.onbZ.toFixed(2)} m` : "单相强迫对流"}`
+        : `10 CFR 50.46 < 1204 °C · ${hasBoil ? `ONB z=${c.onbZ.toFixed(2)} m` : "Single-Phase"}`);
     setRingArc(els.arcClad, pctFrac, effPct > 1204 ? pal.crimson : tr.cladDnbBoost > 25 ? pal.ochre : pal.prussian);
 
     // 4. Outlet Subcooling Gauge
-    els.valSubcool.textContent = c.outletSubcool > 0.05 ? `${c.outletSubcool.toFixed(1)} °C` : `SAT (x=${(c.outletXe * 100).toFixed(1)}%)`;
+    els.valSubcool.textContent = c.outletSubcool > 0.05
+      ? `${c.outletSubcool.toFixed(1)} °C`
+      : `${dict.satPrefix} (x=${(c.outletXe * 100).toFixed(1)}%)`;
     els.ringTxtSubcool.textContent = `${c.tSat.toFixed(0)}°`;
     els.badgeSubcool.textContent = `${state.pressureMPa.toFixed(1)} MPa`;
-    els.subSubcool.textContent = `T_out ${c.outletTemp.toFixed(1)} °C · T_sat ${c.tSat.toFixed(1)} °C`;
+    els.subSubcool.textContent = state.lang === "zh"
+      ? `出口 ${c.outletTemp.toFixed(1)} °C · 饱和 ${c.tSat.toFixed(1)} °C`
+      : `T_out ${c.outletTemp.toFixed(1)} °C · T_sat ${c.tSat.toFixed(1)} °C`;
     const subClass = c.outletXe > 0.05 ? "state-warn" : "state-ok";
     els.cardSubcool.className = `gauge-card ${subClass}`;
     setRingArc(els.arcSubcool, Math.min(Math.max(c.outletSubcool / 40.0, 0.08), 1.0), c.outletXe > 0.05 ? pal.ochre : pal.prussian);
@@ -871,8 +981,8 @@
     // Radial pin footer values at active elevation (hover or peak)
     const idx = state.hoverZIndex !== null ? state.hoverZIndex : c.idxPeak;
     els.pinElevLabel.textContent = state.hoverZIndex !== null
-      ? `z = ${c.z[idx].toFixed(2)} m (Cursor)`
-      : `z = ${c.z[idx].toFixed(2)} m (Peak)`;
+      ? `z = ${c.z[idx].toFixed(2)} m (${dict.elevCursor})`
+      : `z = ${c.z[idx].toFixed(2)} m (${dict.elevPeak})`;
     els.pTcl.textContent = `${c.tCl[idx].toFixed(0)} °C`;
     els.pTfs.textContent = `${c.tFs[idx].toFixed(0)} °C`;
     els.pTco.textContent = `${(c.tCo[idx] + tr.cladDnbBoost).toFixed(1)} °C`;
@@ -1055,6 +1165,7 @@
     ctx.restore();
 
     // Centerline Temperature Readout (auto-contrast against core luminance)
+    const dict = I18N[state.lang];
     const [cr, cg, cb] = thermalRgb(tCl);
     const luma = 0.299 * cr + 0.587 * cg + 0.114 * cb;
     ctx.fillStyle = luma > 152 ? "#16181D" : "#FFFFFF";
@@ -1062,17 +1173,17 @@
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.fillText(`${tCl.toFixed(0)} °C`, cx, cy - 6);
-    ctx.font = "500 9.5px 'JetBrains Mono', monospace";
-    ctx.fillText("UO₂ r = 0", cx, cy + 9);
+    ctx.font = "500 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
+    ctx.fillText(dict.pinCoreCenter, cx, cy + 9);
 
     // Top Header Row (strictly above unit cell)
     const regTxt = isFilmBoil
-      ? "DNB FILM BOILING"
+      ? dict.regFilmBoil
       : isBoiling
-      ? "SUBCOOLED BOILING"
-      : "SINGLE-PHASE CONVECTION";
+      ? dict.regSnb
+      : dict.regSinglePhase;
     const regCol = isFilmBoil ? pal.crimson : isBoiling ? pal.terracotta : pal.prussian;
-    ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textBaseline = "alphabetic";
     ctx.textAlign = "left";
     ctx.fillStyle = regCol;
@@ -1080,17 +1191,17 @@
 
     ctx.textAlign = "right";
     ctx.fillStyle = pal.muted;
+    ctx.font = "600 9.5px 'JetBrains Mono', monospace";
     ctx.fillText(`v = ${(c.G / 705).toFixed(1)} m/s`, w - 10, 15);
 
     // Bottom Summary Row (strictly below unit cell)
     ctx.textAlign = "center";
     ctx.fillStyle = pal.textSec;
-    ctx.font = "500 9.5px 'JetBrains Mono', monospace";
-    ctx.fillText(
-      `ΔT_UO2 ${(tCl - tFs).toFixed(0)}° · ΔT_gap ${(tFs - tCi).toFixed(0)}° · ΔT_clad ${(tCi - tCo + tr.cladDnbBoost).toFixed(0)}°`,
-      cx,
-      h - 8
-    );
+    ctx.font = "500 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
+    const dtStr = state.lang === "zh"
+      ? `芯块 ΔT ${(tCl - tFs).toFixed(0)}° · 气隙 ΔT ${(tFs - tCi).toFixed(0)}° · 包壳 ΔT ${(tCi - tCo + tr.cladDnbBoost).toFixed(0)}°`
+      : `ΔT_UO2 ${(tCl - tFs).toFixed(0)}° · ΔT_gap ${(tFs - tCi).toFixed(0)}° · ΔT_clad ${(tCi - tCo + tr.cladDnbBoost).toFixed(0)}°`;
+    ctx.fillText(dtStr, cx, h - 8);
   }
 
   // =========================================================================
@@ -1122,19 +1233,20 @@
     const sy = (tv) => padT + ph - ((tv - yMin) / (yMax - yMin)) * ph;
 
     // Dedicated Top Legend Strip (strictly above plot frame -> zero curve overlap)
+    const dict = I18N[state.lang];
     ctx.textBaseline = "middle";
-    ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.fillStyle = pal.muted;
     ctx.textAlign = "right";
-    ctx.fillText("T [°C]", padL - 7, 14);
+    ctx.fillText(dict.axYLabel, padL - 7, 14);
 
     const legItems = [
-      ["T_cl", pal.terracotta, false],
-      ["T_fs", pal.ochre, false],
-      ["T_ci", pal.violet, false],
-      ["T_co", pal.crimson, false],
-      ["T_b", pal.prussian, false],
-      [`T_sat ${c.tSat.toFixed(0)}°`, pal.prussian, true],
+      [dict.axLegTcl, pal.terracotta, false],
+      [dict.axLegTfs, pal.ochre, false],
+      [dict.axLegTci, pal.violet, false],
+      [dict.axLegTco, pal.crimson, false],
+      [dict.axLegTb, pal.prussian, false],
+      [`${dict.axLegTsat} ${c.tSat.toFixed(0)}°`, pal.prussian, true],
     ];
     let lx = padL;
     ctx.textAlign = "left";
@@ -1191,8 +1303,8 @@
       ctx.beginPath(); ctx.moveTo(xOnb, padT); ctx.lineTo(xOnb, padT + ph); ctx.stroke();
       ctx.setLineDash([]);
 
-      const onbLbl = `ONB ${c.onbZ.toFixed(2)} m`;
-      ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+      const onbLbl = `${dict.axOnbPrefix} ${c.onbZ.toFixed(2)} m`;
+      ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
       const lblW = ctx.measureText(onbLbl).width + 10;
       const tagX = Math.min(Math.max(xOnb + 5, padL + 4), padL + pw - lblW - 4);
       const tagY = padT + 6;
@@ -1224,9 +1336,9 @@
       ctx.beginPath(); ctx.moveTo(padL, yMelt); ctx.lineTo(padL + pw, yMelt); ctx.stroke();
       ctx.setLineDash([]);
       ctx.fillStyle = pal.crimson;
-      ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+      ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
       ctx.textAlign = "right";
-      ctx.fillText("UO₂ Melt 2800 °C", padL + pw - 6, yMelt - 4);
+      ctx.fillText(dict.axMeltLabel, padL + pw - 6, yMelt - 4);
     }
 
     // Plot curves (archival monograph palette)
@@ -1255,9 +1367,9 @@
     ctx.lineWidth = 1.0;
     ctx.strokeRect(padL, padT, pw, ph);
     ctx.fillStyle = pal.textSec;
-    ctx.font = "500 10.5px 'Inter', sans-serif";
+    ctx.font = "500 10.5px 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textAlign = "center";
-    ctx.fillText("Axial Elevation z [m]", padL + pw * 0.5, h - 6);
+    ctx.fillText(dict.axXLabel, padL + pw * 0.5, h - 6);
 
     // Hover crosshair
     if (state.hoverZIndex !== null) {
@@ -1318,8 +1430,9 @@
     const syFlux = (fv) => padT + ph - (Math.min(fv, fluxCap) / fluxCap) * ph;
 
     // Dedicated Top Header & Legend Strip (above plot box -> zero overlap)
+    const dict = I18N[state.lang];
     ctx.textBaseline = "middle";
-    ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.fillStyle = pal.pine;
     ctx.textAlign = "right";
     ctx.fillText("DNBR", padL - 7, 14);
@@ -1328,9 +1441,9 @@
     ctx.fillText("MW/m²", padL + pw + 7, 14);
 
     const lItems = [
-      ["DNBR(z)", c.mdnbr < 1.3 ? pal.crimson : pal.pine, false],
-      ["q''_CHF (W-3)", pal.prussian, true],
-      ["q''(z)", pal.terracotta, false],
+      [dict.dnbrLegDnbr, c.mdnbr < 1.3 ? pal.crimson : pal.pine, false],
+      [dict.dnbrLegChf, pal.prussian, true],
+      [dict.dnbrLegFlux, pal.terracotta, false],
     ];
     let lx = padL;
     for (const [lbl, col, isDash] of lItems) {
@@ -1392,9 +1505,9 @@
     ctx.beginPath(); ctx.moveTo(padL, yLim); ctx.lineTo(padL + pw, yLim); ctx.stroke();
     ctx.setLineDash([]);
     ctx.fillStyle = pal.crimson;
-    ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textAlign = "left";
-    ctx.fillText("NRC / NNSA Limit = 1.30", padL + 8, Math.min(yLim + 14, padT + ph - 5));
+    ctx.fillText(dict.dnbrLimitLabel, padL + 8, Math.min(yLim + 14, padT + ph - 5));
 
     // Midplane reference line (label placed on left side so it never meets upper-core MDNBR box)
     const xMid = sx(1.83);
@@ -1404,9 +1517,9 @@
     ctx.beginPath(); ctx.moveTo(xMid, padT); ctx.lineTo(xMid, padT + ph); ctx.stroke();
     ctx.setLineDash([]);
     ctx.fillStyle = pal.muted;
-    ctx.font = "500 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "500 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textAlign = "right";
-    ctx.fillText("Midplane z/H = 0.50", xMid - 6, padT + 13);
+    ctx.fillText(dict.dnbrMidplane, xMid - 6, padT + 13);
 
     // Curves
     function plotCurve(arr, mapY, col, lw, dash = []) {
@@ -1438,8 +1551,17 @@
     const mx = sx(c.mdnbrZ);
     const my = syDnbr(c.mdnbr);
     const mCol = c.mdnbr < 1.3 ? pal.crimson : c.mdnbr < 1.6 ? pal.ochre : pal.pine;
+    const statusTxt = c.mdnbr < 1.3 ? dict.statusBreach : c.mdnbr < 1.6 ? dict.statusCaution : dict.statusNominal;
+    const line1 = `MDNBR = ${c.mdnbr.toFixed(3)} (${statusTxt})`;
+    const line2 = state.lang === "zh"
+      ? `位置 z=${c.mdnbrZ.toFixed(2)} m (${(c.mdnbrRel * 100).toFixed(0)}%) · Tong F=${c.tongF[c.mdnbrIdx].toFixed(2)}`
+      : `z=${c.mdnbrZ.toFixed(2)} m (${(c.mdnbrRel * 100).toFixed(0)}%) · Tong F=${c.tongF[c.mdnbrIdx].toFixed(2)}`;
 
-    const boxW = 204, boxH = 36;
+    ctx.font = "700 10px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
+    const w1 = ctx.measureText(line1).width;
+    ctx.font = "500 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
+    const w2 = ctx.measureText(line2).width;
+    const boxW = Math.max(204, Math.ceil(Math.max(w1, w2)) + 16), boxH = 36;
     const bx = Math.min(Math.max(mx - boxW * 0.45, padL + 8), padL + pw - boxW - 8);
     let by = my - boxH - 16;
     if (by < padT + 8) by = Math.min(my + 16, yLim - boxH - 6);
@@ -1473,12 +1595,12 @@
     ctx.stroke();
 
     ctx.fillStyle = mCol;
-    ctx.font = "700 10px 'JetBrains Mono', monospace";
+    ctx.font = "700 10px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textAlign = "left";
-    ctx.fillText(`MDNBR = ${c.mdnbr.toFixed(3)} (${c.status})`, bx + 8, by + 14);
+    ctx.fillText(line1, bx + 8, by + 14);
     ctx.fillStyle = pal.textSec;
-    ctx.font = "500 9.5px 'JetBrains Mono', monospace";
-    ctx.fillText(`z=${c.mdnbrZ.toFixed(2)} m (${(c.mdnbrRel * 100).toFixed(0)}%) · Tong F=${c.tongF[c.mdnbrIdx].toFixed(2)}`, bx + 8, by + 28);
+    ctx.font = "500 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
+    ctx.fillText(line2, bx + 8, by + 28);
 
     // Hover crosshair
     if (state.dnbrHoverIdx !== null) {
@@ -1496,9 +1618,9 @@
     ctx.lineWidth = 1.0;
     ctx.strokeRect(padL, padT, pw, ph);
     ctx.fillStyle = pal.textSec;
-    ctx.font = "500 10.5px 'Inter', sans-serif";
+    ctx.font = "500 10.5px 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textAlign = "center";
-    ctx.fillText("Axial Elevation z [m]", padL + pw * 0.5, h - 6);
+    ctx.fillText(dict.axXLabel, padL + pw * 0.5, h - 6);
   }
 
   function renderTransientTrace() {
@@ -1521,7 +1643,7 @@
 
     // Top Header & Legend Strip (strictly above plot box)
     ctx.textBaseline = "middle";
-    ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.fillStyle = pal.prussian;
     ctx.textAlign = "right";
     ctx.fillText("%", padL - 7, 14);
@@ -1531,10 +1653,10 @@
 
     let lx = padL;
     for (const [lbl, col, isDash] of [
-      ["Flow %", pal.prussian, false],
-      ["Nuc Pwr %", pal.ochre, true],
-      ["Pin Flux % (τ_f)", pal.terracotta, false],
-      ["MDNBR (Right)", pal.pine, false],
+      [dict.transLegFlow, pal.prussian, false],
+      [dict.transLegNuc, pal.ochre, true],
+      [dict.transLegFlux, pal.terracotta, false],
+      [dict.transLegMdnbr, pal.pine, false],
     ]) {
       const tw = ctx.measureText(lbl).width;
       if (lx + 18 + tw > padL + pw) break;
@@ -1593,13 +1715,13 @@
     ctx.beginPath(); ctx.moveTo(padL, yLim); ctx.lineTo(padL + pw, yLim); ctx.stroke();
     ctx.setLineDash([]);
     ctx.fillStyle = pal.crimson;
-    ctx.font = "600 9.5px 'JetBrains Mono', monospace";
+    ctx.font = "600 9.5px 'JetBrains Mono', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textAlign = "left";
-    ctx.fillText("MDNBR Limit = 1.30", padL + 8, Math.min(yLim + 14, padT + ph - 5));
+    ctx.fillText(dict.transLimitLabel, padL + 8, Math.min(yLim + 14, padT + ph - 5));
 
     if (hist.length < 2) {
       ctx.fillStyle = pal.muted;
-      ctx.font = "500 12px 'Inter', sans-serif";
+      ctx.font = "500 12px 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif";
       ctx.textAlign = "center";
       ctx.fillText(dict.transEmptyHint, padL + pw * 0.5, padT + ph * 0.46);
     } else {
@@ -1626,9 +1748,9 @@
     ctx.lineWidth = 1.0;
     ctx.strokeRect(padL, padT, pw, ph);
     ctx.fillStyle = pal.textSec;
-    ctx.font = "500 10.5px 'Inter', sans-serif";
+    ctx.font = "500 10.5px 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif";
     ctx.textAlign = "center";
-    ctx.fillText("Transient Time t [s]", padL + pw * 0.5, h - 6);
+    ctx.fillText(dict.transXLabel, padL + pw * 0.5, h - 6);
   }
 
   // =========================================================================
@@ -1874,11 +1996,15 @@
       state.hoverZIndex = idx;
       const c = state.core;
       const boost = state.transient.cladDnbBoost;
-      els.axialHud.innerHTML =
-        `<strong>z = ${c.z[idx].toFixed(2)} m</strong> (${(c.z[idx] / BASE_CORE.H * 100).toFixed(0)}%)<br>` +
-        `q' = ${(c.qPrime[idx] / 1000).toFixed(1)} kW/m · x_e = ${c.xEq[idx].toFixed(3)}<br>` +
-        `T_cl = ${c.tCl[idx].toFixed(0)} °C · T_fs = ${c.tFs[idx].toFixed(0)} °C<br>` +
-        `T_co = ${(c.tCo[idx] + boost).toFixed(1)} °C · T_b = ${c.tBulk[idx].toFixed(1)} °C`;
+      els.axialHud.innerHTML = state.lang === "zh"
+        ? `<strong>高度 z = ${c.z[idx].toFixed(2)} m</strong>（${(c.z[idx] / BASE_CORE.H * 100).toFixed(0)}%）<br>` +
+          `线功率 q' = ${(c.qPrime[idx] / 1000).toFixed(1)} kW/m · 含汽率 x_e = ${c.xEq[idx].toFixed(3)}<br>` +
+          `中心 T_cl = ${c.tCl[idx].toFixed(0)} °C · 芯表 T_fs = ${c.tFs[idx].toFixed(0)} °C<br>` +
+          `外壁 T_co = ${(c.tCo[idx] + boost).toFixed(1)} °C · 主流 T_b = ${c.tBulk[idx].toFixed(1)} °C`
+        : `<strong>z = ${c.z[idx].toFixed(2)} m</strong> (${(c.z[idx] / BASE_CORE.H * 100).toFixed(0)}%)<br>` +
+          `q' = ${(c.qPrime[idx] / 1000).toFixed(1)} kW/m · x_e = ${c.xEq[idx].toFixed(3)}<br>` +
+          `T_cl = ${c.tCl[idx].toFixed(0)} °C · T_fs = ${c.tFs[idx].toFixed(0)} °C<br>` +
+          `T_co = ${(c.tCo[idx] + boost).toFixed(1)} °C · T_b = ${c.tBulk[idx].toFixed(1)} °C`;
       els.axialHud.classList.add("visible");
       updateTelemetryUI();
     });
@@ -1902,10 +2028,13 @@
       const idx = Math.min(Math.max(Math.round(frac * (state.core.N - 1)), 0), state.core.N - 1);
       state.dnbrHoverIdx = idx;
       const c = state.core;
-      els.dnbrHud.innerHTML =
-        `<strong>z = ${c.z[idx].toFixed(2)} m</strong> · DNBR = <strong>${c.dnbr[idx].toFixed(2)}</strong><br>` +
-        `q''(z) = ${(c.qFlux[idx] / 1e6).toFixed(3)} MW/m²<br>` +
-        `q''_CHF,NU = ${(c.qChfNU[idx] / 1e6).toFixed(3)} MW/m² (Tong F = ${c.tongF[idx].toFixed(3)})`;
+      els.dnbrHud.innerHTML = state.lang === "zh"
+        ? `<strong>高度 z = ${c.z[idx].toFixed(2)} m</strong> · DNBR = <strong>${c.dnbr[idx].toFixed(2)}</strong><br>` +
+          `局部热流 q''(z) = ${(c.qFlux[idx] / 1e6).toFixed(3)} MW/m²<br>` +
+          `临界热流 q''_CHF,NU = ${(c.qChfNU[idx] / 1e6).toFixed(3)} MW/m² (Tong F = ${c.tongF[idx].toFixed(3)})`
+        : `<strong>z = ${c.z[idx].toFixed(2)} m</strong> · DNBR = <strong>${c.dnbr[idx].toFixed(2)}</strong><br>` +
+          `q''(z) = ${(c.qFlux[idx] / 1e6).toFixed(3)} MW/m²<br>` +
+          `q''_CHF,NU = ${(c.qChfNU[idx] / 1e6).toFixed(3)} MW/m² (Tong F = ${c.tongF[idx].toFixed(3)})`;
       els.dnbrHud.classList.add("visible");
     });
     els.canvasDnbr.addEventListener("mouseleave", () => {
@@ -1936,6 +2065,7 @@
 
   function renderChapterList() {
     const notes = window.PWR_NOTES_DATA || [];
+    const dict = I18N[state.lang];
     const q = state.searchQuery.trim().toLowerCase();
     els.chapterList.innerHTML = "";
 
@@ -1948,12 +2078,13 @@
           ch.zhTitle.toLowerCase().includes(q) ||
           ch.enTag.toLowerCase().includes(q) ||
           ch.zhTag.toLowerCase().includes(q) ||
-          ch.markdown.toLowerCase().includes(q)
+          (ch.markdown || "").toLowerCase().includes(q) ||
+          (ch.markdownZh || "").toLowerCase().includes(q)
         );
       });
 
     if (filtered.length === 0) {
-      els.chapterList.innerHTML = `<div style="padding:14px;color:var(--text-muted);font-size:12px;">No matching chapters found.</div>`;
+      els.chapterList.innerHTML = `<div style="padding:14px;color:var(--text-muted);font-size:12px;">${dict.noMatchingCh}</div>`;
       return;
     }
 
@@ -1962,8 +2093,10 @@
       btn.className = `chapter-item${idx === state.chapterIdx ? " active" : ""}`;
       const title = state.lang === "zh" ? ch.zhTitle : ch.enTitle;
       const tag = state.lang === "zh" ? ch.zhTag : ch.enTag;
+      const chBadge = state.lang === "zh" ? `第 ${ch.num} 章` : `CH ${ch.num}`;
+      const minBadge = state.lang === "zh" ? `${ch.readMin} 分钟` : `${ch.readMin} min`;
       btn.innerHTML = `
-        <div class="ch-top"><span>CH ${ch.num}</span><span>${ch.readMin} min</span></div>
+        <div class="ch-top"><span>${chBadge}</span><span>${minBadge}</span></div>
         <div class="ch-title">${title}</div>
         <div class="ch-tag">${tag}</div>
       `;
@@ -1977,10 +2110,17 @@
     if (!notes[idx]) return;
     state.chapterIdx = idx;
     const ch = notes[idx];
+    const totalStr = String(notes.length).padStart(2, "0");
 
-    els.readerBreadcrumb.textContent = `Chapter ${ch.num} / 0${notes.length} · ${state.lang === "zh" ? ch.zhTag : ch.enTag}`;
-    els.readerReadTime.textContent = `~${ch.readMin} min · Offline KaTeX`;
-    els.readerBody.innerHTML = renderMarkdownWithProtectedMath(ch.markdown);
+    els.readerBreadcrumb.textContent = state.lang === "zh"
+      ? `第 ${ch.num} / ${totalStr} 章 · ${ch.zhTag}`
+      : `Chapter ${ch.num} / ${totalStr} · ${ch.enTag}`;
+    els.readerReadTime.textContent = state.lang === "zh"
+      ? `约 ${ch.readMin} 分钟 · 离线 KaTeX 渲染`
+      : `~${ch.readMin} min · Offline KaTeX`;
+
+    const mdSource = state.lang === "zh" && ch.markdownZh ? ch.markdownZh : ch.markdown;
+    els.readerBody.innerHTML = renderMarkdownWithProtectedMath(mdSource);
 
     // Render KaTeX math offline
     if (typeof window.renderMathInElement === "function") {
@@ -1990,6 +2130,7 @@
           { left: "$", right: "$", display: false },
         ],
         throwOnError: false,
+        strict: false,
       });
     }
 
@@ -2013,28 +2154,39 @@
   // 12. NAVIGATION, THEME & BILINGUAL SWITCHING
   // =========================================================================
 
-  function applyLanguage() {
+  function applyLanguage(rerenderReader = true) {
     const dict = I18N[state.lang];
     try { localStorage.setItem("pwr_lang", state.lang); } catch {}
     document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
+    document.title = dict.pageTitle;
+
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (dict[key]) el.textContent = dict[key];
     });
-    els.noteSearch.placeholder = dict.searchPlaceholder;
-    els.btnPrevCh.textContent = dict.prevCh;
-    els.btnNextCh.textContent = dict.nextCh;
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (dict[key]) el.placeholder = dict[key];
+    });
+    document.querySelectorAll("[data-i18n-title]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-title");
+      if (dict[key]) el.title = dict[key];
+    });
+
     els.themeToggle.textContent = state.theme === "dark" ? dict.themeLight : dict.themeDark;
     els.dnbrPanelTitle.textContent = state.dnbrViewMode === "axial" ? dict.vizDnbrTitle : dict.vizTransTitle;
+    els.lightboxImg.alt = dict.lightboxAlt;
 
-    const notes = window.PWR_NOTES_DATA || [];
-    const curCh = notes[state.chapterIdx];
-    if (curCh) {
-      els.readerBreadcrumb.textContent = `Chapter ${curCh.num} / 0${notes.length} · ${state.lang === "zh" ? curCh.zhTag : curCh.enTag}`;
-    }
+    const portalUrl = `https://zephyr-zzf27.github.io/?lang=${state.lang}`;
+    if (els.portalBackLink) els.portalBackLink.href = portalUrl;
+    if (els.footerPortalLink) els.footerPortalLink.href = portalUrl;
 
     updateTelemetryUI();
-    renderChapterList();
+    if (rerenderReader) {
+      openChapter(state.chapterIdx, false);
+    } else {
+      renderChapterList();
+    }
   }
 
   function switchTab(tab) {
@@ -2056,13 +2208,13 @@
 
     els.langToggle.addEventListener("click", () => {
       state.lang = state.lang === "en" ? "zh" : "en";
-      applyLanguage();
+      applyLanguage(true);
     });
 
     els.themeToggle.addEventListener("click", () => {
       state.theme = state.theme === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", state.theme);
-      applyLanguage();
+      applyLanguage(false);
     });
 
     els.noteSearch.addEventListener("input", (e) => {
@@ -2079,8 +2231,7 @@
 
     bindControlEvents();
     recomputeCore();
-    applyLanguage();
-    openChapter(0, false);
+    applyLanguage(true);
     requestAnimationFrame(animLoop);
   }
 

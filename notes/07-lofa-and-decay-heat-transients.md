@@ -6,7 +6,7 @@
 A **Complete Loss of Forced Reactor Coolant Flow (LOFA)** occurs when electrical power to all Reactor Coolant Pumps (RCPs) is lost simultaneously. Why doesn't the core immediately experience catastrophic DNB? Three engineered physics barriers work in tandem:
 
 1. **RCP Flywheel Rotational Inertia**: Heavy forged steel flywheels mounted on each RCP shaft store tens of megajoules of kinetic energy, forcing primary coolant flow to coast down gradually rather than halting instantaneously.
-2. **Fast Reactor Protection System (RPS) SCRAM**: Under-voltage / low-flow detectors trip the control rod drive mechanisms within $\Delta t_{\text{trip}} \approx 1.5\text{–}2.0\text{ s}$, inserting $-7000\text{ pcm}$ ($-10\$$) of negative reactivity via gravity-dropped $\text{Ag–In–Cd}$ / $\text{B}_4\text{C}$ control rods.
+2. **Fast Reactor Protection System (RPS) SCRAM**: Under-voltage / low-flow detectors trip the control rod drive mechanisms within $\Delta t_{\text{trip}} \approx 1.5\text{–}2.0\text{ s}$, inserting $-7000\text{ pcm}$ ($\approx -10\text{ dollars}$, i.e. $-10\,\beta_{\text{eff}}$) of negative reactivity via gravity-dropped $\text{Ag–In–Cd}$ / $\text{B}_4\text{C}$ control rods.
 3. **Passive Natural Circulation**: After forced flow coasts down, density difference between hot water in the core ($\rho_{\text{hot}} \approx 660\text{ kg/m}^3$) and cooled water in the elevated steam generator tubes ($\rho_{\text{cold}} \approx 745\text{ kg/m}^3$) drives steady buoyancy-powered circulation ($\dot{m}_{\text{nc}} \approx 5\text{–}7\%$ of nominal flow), easily carrying away long-term fission-product decay heat!
 
 ---

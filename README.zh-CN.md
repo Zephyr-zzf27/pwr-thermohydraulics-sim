@@ -2,7 +2,7 @@
 
 **压水堆（PWR）子通道热工水力、圆柱燃料棒多区导热、W-3 临界热流密度（DNBR）安全裕量与失流事故（LOFA）瞬态分析**
 
-[English README](README.md) · [在线仿真与讲义阅读器 (GitHub Pages)](https://zephyr-zzf27.github.io/pwr-thermohydraulics-sim/) · [八章热工水力讲义](notes/01-pwr-primary-loop-architecture.md)
+[English README](README.md) · [在线仿真与讲义阅读器 (GitHub Pages)](https://zephyr-zzf27.github.io/pwr-thermohydraulics-sim/?lang=zh) · [八章中文热工水力讲义](notes-zh/01-pwr-primary-loop-architecture.md)
 
 ---
 
@@ -37,7 +37,7 @@
 - **`thermo/dnbr.py`**：西屋 **W-3** 均匀热流 CHF 关联式与 **Tong (1967)** 非均匀轴向 $F$ 因子，计算 $\text{DNBR}(z)$、最小烧毁比 $\text{MDNBR}$（捕捉上半堆芯偏移现象）、$1.30$ 限值校核及二维功率–流量安全运行包线图。
 - **`thermo/transient.py`**：耦合 **LOFA** 主泵飞轮惰转（$\tau_p = 11\text{ s}$）、自动/手动 **SCRAM**、**ANSI/ANS-5.1** 与 **Way–Wigner** 衰变热、燃料热惯性 ODE（$\tau_f \approx 3.81\text{ s}$）以及 DNB 后膜态沸腾包壳超温模型。
 - **`docs/`**：静态前端热工水力求解器与离线 **KaTeX + Marked** 八章讲义阅读器，前端计算与 Python `thermo/` 保持 4 位有效数字一致。
-- **`notes/`**：八章完整公式推导讲义，涵盖一回路能量平衡至船用核动力及一体化小型堆（SMR）海洋摇摆热工水力（结合哈工程“三海一核”学科方向）。
+- **`notes/` 与 `notes-zh/`**：中英双语八章完整公式推导讲义，涵盖一回路能量平衡、燃料棒导热、强迫对流、过冷泡核沸腾、W-3 临界热流密度、热管因子、LOFA 瞬态及船用核动力/一体化小型堆（SMR）海洋摇摆热工水力（结合哈工程“三海一核”学科方向与阎昌琪《船用核动力装置》）。
 
 ---
 

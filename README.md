@@ -122,7 +122,8 @@ pwr-thermohydraulics-sim/
 ├── tests/                  # 21-test physics and analytical benchmark verification suite
 ├── scripts/                # Pure-vector SVG publication figure generator
 ├── assets/figures/         # 5 vector SVG figures generated directly from thermo/
-├── notes/                  # 8 formula-complete chapters (Ch. 01–08)
+├── notes/                  # 8 formula-complete English chapters (Ch. 01–08)
+├── notes-zh/               # 8 authentic Chinese chapters (Ch. 01–08, 于平安 & 阎昌琪 terminology)
 ├── docs/                   # Static web simulator and offline KaTeX monograph reader
 ├── build.mjs               # Asset bundler for docs/
 ├── CITATION.cff            # Citation metadata
